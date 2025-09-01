@@ -1,0 +1,11 @@
+.newsHeaders{
+    margin: 4rem 0rem;
+}
+.filter{
+    display: flex;
+    justify-content: flex-end;
+}
+.filter select{
+    height: max-content;
+    padding: 10px 40px;
+}

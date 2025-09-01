@@ -1,0 +1,264 @@
+.form{
+    margin-top: 30px;
+}
+
+.ExchangeHead{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    align-items: center;
+}
+
+.ExchangeHead span{
+    font-weight: bold;
+    font-size: xx-large;
+}
+
+.SearchBox{
+    position: relative;
+}
+.SearchBox input{
+    border-radius: 50px;
+    height: 40px;
+    border: 1px solid blue;
+    padding-left: 40px;
+    background-color: rgb(242, 242, 251);
+    background: rgb(242, 242, 251);
+    min-width: 300px;
+    
+}
+
+.SearchBox svg{
+    position: absolute;
+    left: 10px;
+    top: 7px;
+    color: #b7b7b7;
+    font-size: 26px;
+    
+}
+
+.Instruction{
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.Instruction p{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.Instruction select:focus{
+    outline: none;
+    box-shadow: none;
+    border: 1px solid blue;
+}
+.Instruction select{
+    outline: none;
+    border-radius: 50px;
+    height: 80px;
+    padding: 10px 60px;
+    border: 1px solid blue;
+    font-size: 20px;
+    font-weight: 520;
+    margin: 30px 0px;
+    background-color: rgb(242, 242, 251);
+    background-size: 26px;
+    background-position: right 2.75rem center;
+}
+
+.Instruction input {
+    outline: none;
+    border-radius: 50px;
+    height: 80px;
+    padding: 10px 60px;
+    border: 1px solid blue;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 30px 0px;
+    background-color: rgb(242, 242, 251);
+}
+.Instruction input:focus{
+    outline: none;
+}
+.Instruction label{
+    
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 34px;
+    padding-left: 40px;
+    padding-bottom: 10px;
+}
+
+.exIns p{
+    /* padding: 0px 40px; */
+    padding: 0px 40px 0px 40px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 34px;
+    white-space: break-spaces;
+    word-break: break-all;
+}
+.checkBox div{
+    display: flex;
+}
+.checkBox label{
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0px 0px 30px 0px;
+}
+.checkBox input{
+    width: 25px;
+    height: 25px;
+    border-radius: 50px !important;
+    border: 1px solid blue;
+    background-color: rgb(242, 242, 251);
+}
+.textBox textarea{
+    outline: none;
+    border-radius: 25px;
+    padding: 45px 60px;
+    border: 1px solid blue;
+    font-size: 20px;
+    font-weight: 520;
+    margin: 40px 0px;
+    background-color: rgb(242, 242, 251);
+    color: black;
+}
+
+.dropDown{
+    padding-left: 70px;
+    text-align: start;
+    border: 1px solid blue;
+    border-radius: 50px;
+    height: 80px;
+    background-color: rgb(242, 242, 251);
+    color: black;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.dropDown :hover{
+    background-color: white;
+}
+
+.dropOptions{
+    background-color: rgb(242, 242, 251);
+}
+
+
+.submitForm {
+    background-color: blue;
+    color: white;
+    width: 50%;
+    border-radius: 56px;
+    border: none;
+    height: 60px;
+    margin: 80px 0px;
+    font-size: large;
+    font-weight: 500;
+}
+
+.submitForm:hover{
+    background-color: white;
+    color: blue;
+    border: 1px solid blue;
+}
+.Instruction .checkBox input {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f0f4f8;
+    color: #333;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  .heading {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .message {
+    font-size: 18px;
+    color: #666;
+  }
+  
+  .loginLink {
+    color: #007bff;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  
+  .loginLink:hover {
+    color: #0056b3;
+  }
+
+  
+  @media (max-width:1199px){
+    .exIns p{
+        /* padding: 0px 40px; */
+        padding: 0px 20px 20px 20px;
+    }
+    .checkBox label{
+        margin: 0px 0px 20px 0px;
+    }
+  }
+
+  @media (max-width:767px){
+    .ExchangeHead{
+        flex-wrap: wrap;
+    }
+    .ExchangeHead span{
+        width: 100%;
+        display: block;
+        margin-top:20px;
+    }
+    .Instruction{
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+    .Instruction p,.exIns p{
+        font-size: 16px;
+        font-weight: 500;
+    }
+    .Instruction select,.Instruction input,.dropDown{
+        height: 55px;
+        padding: 10px 20px;
+        font-size: 14px; 
+        background-size: 14px;
+        background-position: right 1.5rem center;
+        margin:10px 0px;
+    }
+    .textBox textarea{
+        padding: 25px 20px;
+        font-size: 16px;
+        margin:  0px;
+        margin-bottom: 20px;
+    }
+    .Instruction label{
+    
+        font-size: 16px;
+        font-weight: 600;
+        line-height:1.5;
+        padding-left: 20px;
+        margin-bottom: 20px;
+        white-space: break-spaces;
+        word-break: break-all;
+    }
+    .checkBox input{
+        width: 20px;
+        height: 20px;
+    }
+  }

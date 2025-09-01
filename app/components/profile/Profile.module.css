@@ -1,0 +1,111 @@
+.hero {
+    position: relative;
+    display: flex;
+    min-height: calc(-108px + 100vh);
+    max-width: 1420px;
+    margin: auto;
+}
+.sideSection{
+    
+
+padding: 20px;
+    z-index: 10;
+    background-color: #f6f6f6;
+}
+
+.community{
+    position: sticky;
+    top: 20px;
+    align-self: flex-start;
+    position: relative;
+}
+.community .menuItem{
+    border-radius: 8px;
+    min-width: 200px;
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    padding: 14px 16px;
+    color: black;
+    margin-bottom: 4px;
+    cursor: pointer;
+}
+.community .menuItem:hover{
+    background: #526ad0;
+    color: #fff;
+}
+.community a{
+    text-decoration: none !important;
+    color: black;
+    
+}
+.logo{
+    box-sizing: border-box;
+    margin: 0px;
+    margin-bottom: 24px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo button{
+    display: none;
+}
+.profilePic{
+padding: 20px;
+}
+.profileDetails {
+    display: flex;
+align-items: center;
+  
+    gap: 20px;
+}
+.Edit{
+
+}
+.Edit button{
+    border: none;
+    border-radius: 14px;
+    padding: 10px 25px;
+    
+}
+.link {
+    text-decoration: none;
+    color: black;
+    padding-top: 50px;
+}
+.link button{
+    border: none;
+    border-radius: 14px;
+    background-color: bisque;
+    padding: 5px 20px;
+}
+.link button:hover{
+    background-color: #526ad0;
+    color: white;
+}
+.ProfileImg{
+    max-width: 80px;
+}
+@media (max-width:767px){
+    .logo button{
+        display: block;
+        background: #546ccf;
+        color: #fff;
+        border: none;
+        font-size: 25px;
+    }
+    .community .menuItem{
+        border-top: 1px solid #cccccc57;
+        border-radius: 0;
+    }
+    .ProfileImg{
+        max-width: 50px;
+    }
+    .profilePic{
+        padding: 20px 0;
+        }
+        .community .menuItem{
+            padding: 10px 16px;
+        }
+}
